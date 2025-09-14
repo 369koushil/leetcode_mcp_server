@@ -1,0 +1,25 @@
+{
+  "name": "leetcode_mcp",
+  "version": "1.0.0",
+  "description": "leetcode mcp server",
+  "license": "ISC",
+  "author": "369koushil",
+ "type": "module",
+
+  "main": "index.js",
+ "scripts": {
+  "dev": "ts-node src/index.ts",
+  "build": "tsc",
+  "start": "node dist/index.js",
+  "lint": "tsc --noEmit",
+  "test": "echo \"No tests yet!\" && exit 0"
+},
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.4.0",
+    "typescript": "^5.9.2"
+  }
+}
